@@ -483,3 +483,11 @@ footer a:hover{color:var(--brass-light);}
   *{transition:none !important;}
   html{scroll-behavior:auto;}
 }
+
+/* Guía local (páginas de municipio) */
+.local-guide{padding:72px 0;background:var(--paper)}
+.local-guide-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:28px}
+.local-guide-item{background:#fff;border:1px solid var(--line);border-top:3px solid var(--brass);border-radius:10px;padding:22px}
+.local-guide-item h3{font-family:var(--display);font-size:1.15rem;margin:0 0 8px;color:var(--ink)}
+.local-guide-item p{margin:0;color:var(--ink);line-height:1.6}
+@media (max-width:760px){.local-guide-grid{grid-template-columns:1fr}.local-guide{padding:52px 0}}
